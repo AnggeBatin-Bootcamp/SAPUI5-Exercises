@@ -1,9 +1,19 @@
 <mvc:View xmlns:mvc="sap.ui.core.mvc" xmlns="sap.m" controllerName="exercise3.controller.MainView">
     <Page id="page" title="{i18n>title}" backgroundDesign="Solid">
     <content>
-    <HBox justifyContent="Center" width="100%">
-        <Input xmlns="sap.m" id="input0" width="50%" value="Insert number 1-999 " class="italicInput" type="Number" fieldWidth="70%" showTableSuggestionValueHelp="false" showValueStateMessage="false" enableSuggestionsHighlighting="false"/><Button xmlns="sap.m" text="Generate" id="button0"/>
-    </HBox>
+    <VBox 
+        width="100%" alignItems="Center" justifyContent="Center">
+        <Text text="{i18n>description}" class="sapUISmallMargiin"/>
+        <HBox 
+            justifyContent="Center" width="100%">
+                 <Input xmlns="sap.m" id="input0" width="50%" value="Insert number 1-999 " class="italicInput" type="Number" fieldWidth="70%" showTableSuggestionValueHelp="false" showValueStateMessage="false" enableSuggestionsHighlighting="false"/>
+                <Button xmlns="sap.m" text="Generate" id="button0" press="onGeneratePress"/>
+        </HBox>
+        <Text 
+            id="generatedText"
+            class="sapUISmallMarginTop"/>
+        
+    </VBox>
     </content>
     </Page>
 </mvc:View>
