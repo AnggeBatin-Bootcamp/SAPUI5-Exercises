@@ -30,8 +30,8 @@
             <Input xmlns="sap.m" value="" id="input4" fieldWidth="20%" class="sapUiTinyMarginEnd"/>
             <Input xmlns="sap.m" value="" id="input5" fieldWidth="20%"/>
             <Button xmlns="sap.m" text="Generate" id="button3" press="onPerimeterPress"/>
-            <Text id="generatedPerimeter" class="sapUISmallMarginTop"/>
      </HBox>
+         <Text id="generatedPerimeter" class="sapUISmallMarginTop"/>
      </VBox>
 
     <VBox width="100%" alignItems="Center" justifyContent="Center" class="sapUiMediumMarginTop">   
